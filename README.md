@@ -265,8 +265,6 @@ The prompt has two halves.
 
 **Then the page.** A fixed set of 15 cards, a fixed colour scheme and a detailed layout and navigation spec aim to make every Wrapped look similar and work on a laptop and a phone. You can print the page to get one card per page.
 
-Looking for a video-style recap instead? See [Work Unwrapped 2026](https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-work-unwrapped-2026).
-
 ## Contributors
 
 [Tanel Vahk](https://github.com/tvahk)
@@ -287,6 +285,13 @@ Version|Date|Comments
    - **Copilot in SharePoint** - it can create the page directly in the site.
 4. Click through the cards with Back and Next (or the arrow keys). If something looks wrong, ask Copilot to fix that card.
 5. Check every card for accuracy and sensitive details before you share the poster or the Teams post.
+
+### Make it your own
+
+- Use your own brand colours in `COLOUR_BRAND`, `COLOUR_BRAND_2` and `COLOUR_ACCENT`.
+- Swap the persona list in card 14 for personas that fit your team.
+- Ask for a recap of a single quarter or project instead of the whole year.
+- Not client-facing? The prompt already switches clients to internal teams or stakeholders.
 
 ## Prerequisites
 
